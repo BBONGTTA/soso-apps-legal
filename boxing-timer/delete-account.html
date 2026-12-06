@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>복싱 타이머 계정 및 데이터 삭제 안내</title>
+<style>
+  body{margin:0;background:#faf9f6;color:#232322;font:16px/1.75 "Noto Sans KR","Malgun Gothic",sans-serif}
+  main{max-width:720px;margin:0 auto;padding:40px 20px 80px}
+  h1{font-size:28px;margin:0 0 8px}
+  h2{font-size:20px;margin:36px 0 10px}
+  .meta{color:#5b5b57;font-size:14px;margin-bottom:28px}
+  ol,ul{padding-left:22px}
+  li{margin-bottom:6px}
+  table{width:100%;border-collapse:collapse;font-size:15px;margin:10px 0}
+  th,td{text-align:left;padding:8px 10px;border-bottom:1px solid #e4e1d8;vertical-align:top}
+  th{color:#5b5b57;font-size:13px}
+  .box{background:#e8f2fd;border-radius:10px;padding:14px 16px}
+  a{color:#0d4d8a}
+  @media (prefers-color-scheme:dark){
+    body{background:#17181a;color:#eceae4}
+    .meta,th{color:#b3b0a8}
+    th,td{border-bottom-color:#302f2c}
+    .box{background:#1c2c3a}
+    a{color:#a9d3fb}
+  }
+  code{background:#efece4;padding:0 4px;border-radius:4px;font-size:90%}
+  @media (prefers-color-scheme:dark){code{background:#2a2b2e}}
+</style>
+</head>
+<body>
+<!-- 게시 전 검토 필요: [확인 필요] 표시를 모두 해소한 뒤 공개할 것 -->
+<main>
+<h1>복싱 타이머 계정 및 데이터 삭제 안내</h1>
+<p class="meta">앱: 복싱 타이머 · 운영자: 소소앱스 (Soso Apps) · 문의: <a href="mailto:jomin4119@gmail.com">jomin4119@gmail.com</a></p>
+<h2>앱에서 직접 삭제하기 (가장 빠름)</h2>
+<ol>
+<li>복싱 타이머 앱을 열고 하단 <strong>커뮤니티</strong> 탭에서 로그인합니다.</li>
+<li><strong>프로필</strong> 화면으로 이동합니다. [확인 필요: 실제 메뉴 위치]</li>
+<li><strong>탈퇴</strong> 버튼을 누릅니다.</li>
+<li>되돌릴 수 없다는 확인 문구를 읽고 탈퇴를 확정하면 계정과 서버에 저장된 모든 정보가 삭제되고 로그아웃됩니다.</li>
+</ol>
+<h2>앱을 쓸 수 없을 때: 이메일로 요청하기</h2>
+<p>앱을 지웠거나 로그인할 수 없는 경우 <a href="mailto:jomin4119@gmail.com">jomin4119@gmail.com</a> 으로 삭제를 요청해 주세요.</p>
+<ul>
+<li>제목: <code>[복싱 타이머] 계정 삭제 요청</code></li>
+<li>내용: 로그인에 쓴 방법(카카오 또는 구글), 로그인 계정의 이메일 주소, 앱에서 쓴 닉네임</li>
+<li>본인 확인을 위해 추가로 질문할 수 있습니다. 본인 확인 후 <strong>영업일 기준 [확인 필요: 처리 기간, 예: 7일] 이내</strong>에 삭제하고 완료 메일을 보냅니다. 법정 기한(10일) 안에 처리합니다. (개인정보 보호법 시행령상 삭제·정지 요구 후 10일 이내)</li>
+</ul>
+<h2>삭제되는 데이터</h2>
+<table><thead><tr><th>데이터</th><th>처리</th></tr></thead><tbody><tr><td>계정 정보(로그인 식별자, 이메일)</td><td>탈퇴 즉시 삭제</td></tr><tr><td>프로필(닉네임, 지역, 운동 경력)</td><td>탈퇴 즉시 삭제</td></tr><tr><td>내가 쓴 글·댓글, 첨부한 사진(저장소의 파일 포함), 올린 영상 링크</td><td>탈퇴 즉시 삭제 (내 글에 달린 다른 회원의 댓글도 함께 사라짐)</td></tr><tr><td>내가 한 신고·차단 기록, 내 글·댓글에 접수된 신고 기록</td><td>탈퇴 즉시 삭제</td></tr><tr><td>앱 안 알림 내역</td><td>탈퇴 즉시 삭제 (탈퇴하지 않아도 30일 뒤 자동 삭제)</td></tr><tr><td>이용약관 동의 기록</td><td>탈퇴 즉시 삭제</td></tr></tbody></table>
+<ul>
+<li>서버 백업본에 남은 사본은 백업 주기에 따라 순차적으로 사라집니다. [확인 필요: Supabase 백업 보관 기간]</li>
+<li>카카오·구글 쪽 계정과 로그인 연동 기록은 각 서비스에서 따로 관리합니다. 연동을 끊으려면 카카오(계정 설정 → 연결된 서비스 관리) 또는 구글(계정 → 보안 → 타사 앱 액세스)에서 복싱 타이머를 해제하세요.</li>
+</ul>
+<h2>삭제되지 않는 데이터</h2>
+<p>폰 안에만 저장된 타이머 설정·프리셋·훈련 일지는 서버로 보내지 않았으므로 탈퇴해도 그대로입니다. 앱을 삭제하거나 폰 설정에서 앱 데이터를 지우면 함께 사라집니다.</p>
+<h2>참고</h2>
+<ul>
+<li>삭제한 계정과 데이터는 복구할 수 없습니다.</li>
+<li>계정은 두고 일부만 지우고 싶다면 앱에서 글·댓글을 각각 삭제할 수 있습니다.</li>
+<li>자세한 내용은 <a href="privacy.html">개인정보처리방침</a>과 <a href="terms.html">이용약관</a>을 참고하세요.</li>
+</ul>
+</main>
+</body>
+</html>
